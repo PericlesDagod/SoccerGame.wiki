@@ -1,6 +1,3 @@
-## Source
-[Pes Master](https://www.pesmaster.com/pes-2021/)
-
 ## Description
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
 * [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
@@ -41,3 +38,6 @@ Player:ApplyForce( Acc )
 ```
 50 to 100 Acceleration's Stat Example:
 * Acceleration: 750 ~ 1000
+
+## Source
+[Pes Master](https://www.pesmaster.com/pes-2021/)
