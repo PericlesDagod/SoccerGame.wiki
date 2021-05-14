@@ -3,4 +3,4 @@
 ### Table of Contents
 * [League, teams and players](https://github.com/PericlesDagod/SoccerGame/wiki/Teams)
 * [Controls](https://github.com/PericlesDagod/SoccerGame/wiki/Controls)
-* [Stats Math]()
+* [Stats Math](https://github.com/PericlesDagod/SoccerGame/wiki/Stats)
