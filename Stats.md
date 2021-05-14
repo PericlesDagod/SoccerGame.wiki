@@ -4,7 +4,7 @@
 ## Index
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
 * [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
-* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
+* [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
 
 ## Player's stats
 ### Finishing
