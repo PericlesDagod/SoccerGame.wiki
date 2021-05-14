@@ -20,23 +20,21 @@ Indicates how quickly the player is able to reach his top running speed
   Not implemented
 ### Physical
 ``` lua
--- Formula
 Max = 12
 
 PlayerMass = ( (Physical*1.5-50) / 100) * Max
 InnerCircleRadius = PlayerMass
 ```
-50 to 100 Physical's Stat Example:
+50 ~ 100 Physical's Stat Equals:
 * Weight and Inner Circle Radius: 3 ~ 12
 ### Acceleration
 ``` lua
--- Formula
 Max = 1000
 
 Acc = ( 0.5+(Acceleration/200) ) * Max
 Player:ApplyForce( Acc )
 ```
-50 to 100 Acceleration's Stat Example:
+50 to 100 Acceleration's Stat Equals:
 * Acceleration: 750 ~ 1000
 
 # Source
