@@ -8,12 +8,12 @@
 * [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration-1)
 
 # Brief description
-### Finishing
-  Not implemented
-### Physical
-  Indicates how much the player weight and how big is his inner circle
-### Acceleration
-Indicates how quickly the player is able to reach his top running speed
+* Finishing
+> Not implemented
+* Physical
+> Indicates how much the player weight and how big is his inner circle
+* Acceleration
+> Indicates how quickly the player is able to reach his top running speed
 
 # Code and Formula
 ### Finishing
