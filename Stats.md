@@ -4,6 +4,7 @@
 ## Index
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
 * [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
+* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
 
 ## Player's stats
 ### Finishing
@@ -19,3 +20,14 @@ InnerCircleRadius = PlayerMass
 ```
 50 to 100 Physical's Stat Example:
 * Weight and Inner Circle Radius: 3 ~ 12
+### Acceleration
+Indicates how quickly the player is able to reach his top running speed
+``` lua
+-- Formula
+Max = 1000
+
+Acc = ( 0.5+(Acceleration/200) ) * Max
+Player:ApplyForce( Acc )
+```
+50 to 100 Acceleration's Stat Example:
+* Acceleration: 750 ~ 1000
