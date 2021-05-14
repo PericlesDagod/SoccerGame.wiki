@@ -9,4 +9,4 @@
 - [ ] Make substitution possible with gamepad
 - [ ] Fix the throw in position bug
 - [ ] Implement other player stats
-- [ ] LB change cursor to player closest to ball
+- [ ] LB change cursor to player closer to ball
