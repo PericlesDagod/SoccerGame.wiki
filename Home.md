@@ -1,6 +1,6 @@
 ## SoccerGame by Sinny info
 
 ### Table of Contents
-* Teams, League and players added
+* [League, teams and players](https://github.com/PericlesDagod/SoccerGame/wiki/Teams)
 * Controls
 * Stats math
