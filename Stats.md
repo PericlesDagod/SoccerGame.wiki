@@ -2,8 +2,8 @@
 [Pes Master](https://www.pesmaster.com/pes-2021/)
 
 ## Index
-* [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats/_edit#finishing)
-* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats/_edit#physical)
+* [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
+* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
 
 ## Player's stats
 ### Finishing
