@@ -8,4 +8,4 @@
 ### TODO:
 - [ ] Make substitution possible with gamepad
 - [ ] Fix the throw in position bug
-- [ ] Implement other stats stat
+- [ ] Implement other player stats
