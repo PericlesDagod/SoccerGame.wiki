@@ -1,5 +1,5 @@
 ## Premier League
-* Chelsea
+* Chelsea ( 40% )
 
 ## LaLiga Santander
-* Real Madrid
+* Real Madrid ( 18% )
