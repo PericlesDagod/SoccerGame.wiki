@@ -37,5 +37,5 @@ Player:ApplyForce( Acc )
 50 to 100 Acceleration's Stat Equals:
 * Acceleration: 750 ~ 1000
 
-# Source
+# Stats Data Base Source
 [Pes Master](https://www.pesmaster.com/pes-2021/)
