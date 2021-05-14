@@ -15,7 +15,7 @@
 ### Acceleration
 Indicates how quickly the player is able to reach his top running speed
 
-## Code and Formula
+# Code and Formula
 ### Finishing
   Not implemented
 ### Physical
