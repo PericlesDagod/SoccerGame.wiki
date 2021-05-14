@@ -1,3 +1,4 @@
+> (%) Players % included to the team
 ## Premier League
 * Chelsea ( 40% )
 
