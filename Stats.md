@@ -1,11 +1,11 @@
 ## Description
+* Finishing
+* Physical
+* Acceleration
+## Code and Formula used
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
 * [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
 * [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
-## Code and Formula used
-* [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing-1)
-* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical-1)
-* [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration-1)
 
 # Brief description
 * Finishing
