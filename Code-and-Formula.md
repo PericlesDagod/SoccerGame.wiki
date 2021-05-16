@@ -1,9 +1,9 @@
-* [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
-* [Kick Power](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
-* [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
-* [Speed](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#speed)
-* [Passing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#passing)
-* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
+* [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#finishing)
+* [Kick Power](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#kick-power)
+* [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#acceleration)
+* [Speed](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#speed)
+* [Passing](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#passing)
+* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#physical)
 
 # Code and Formula
 ### Finishing
