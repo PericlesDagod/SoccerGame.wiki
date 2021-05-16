@@ -3,11 +3,14 @@
 * Physical
 * Acceleration
 * Speed
+* Passing
+
 ## Code and Formula used
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
 * [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
 * [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
 * [Speed](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#speed)
+* [Passing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#passing)
 
 # Brief description
 * Finishing
@@ -18,6 +21,8 @@
 > Indicates how quickly the player is able to reach his top running speed
 * Speed
 > Indicates player's top running speed
+* Passing
+> Not implemented
 
 # Code and Formula
 ### Finishing
@@ -51,6 +56,9 @@ Spd = ( 0.5+(Speed/200) ) * Max
 ```
 50 to 100 Speed's Stat Equals:
 * Speed: 192 ~ 256
+
+### Passing
+  Not implemented
 
 # Stats Data Base Source
 [Pes Master](https://www.pesmaster.com/pes-2021/)
