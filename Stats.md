@@ -26,7 +26,9 @@
 
 # Code and Formula
 ### Finishing
-  Not implemented
+  ``` 
+Not implemented
+```
 
 ### Physical
 ``` lua
@@ -58,7 +60,9 @@ Spd = ( 0.5+(Speed/200) ) * Max
 * Speed: 192 ~ 256
 
 ### Passing
-  Not implemented
+  ``` 
+Not implemented
+```
 
 # Stats Data Base Source
 [Pes Master](https://www.pesmaster.com/pes-2021/)
