@@ -3,6 +3,7 @@
 * [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#acceleration)
 * [Speed](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#speed)
 * [Passing](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#passing)
+* [Defense](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#defense)
 * [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula#physical)
 
 # Code and Formula
@@ -41,6 +42,13 @@ Spd = ( 0.5+(Speed/200) ) * Max
   ``` 
 Not implemented
 ```
+
+### Defense
+  ``` lua
+KP = 25 + (Kick Power/2)
+```
+50 to 100 Kick Power's Stat Equals:
+* Kick Power: 50 ~ 75
 
 ### Physical
 ``` lua
