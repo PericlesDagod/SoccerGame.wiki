@@ -2,10 +2,12 @@
 * Finishing
 * Physical
 * Acceleration
+* Speed
 ## Code and Formula used
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
 * [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
 * [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
+* [Speed](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#speed)
 
 # Brief description
 * Finishing
@@ -18,6 +20,7 @@
 # Code and Formula
 ### Finishing
   Not implemented
+
 ### Physical
 ``` lua
 Max = 12
@@ -27,7 +30,18 @@ InnerCircleRadius = PlayerMass
 ```
 50 ~ 100 Physical's Stat Equals:
 * Weight and Inner Circle Radius: 3 ~ 12
+
 ### Acceleration
+``` lua
+Max = 1000
+
+Acc = ( 0.5+(Acceleration/200) ) * Max
+Player:ApplyForce( Acc )
+```
+50 to 100 Acceleration's Stat Equals:
+* Acceleration: 750 ~ 1000
+
+### Speed
 ``` lua
 Max = 1000
 
