@@ -12,7 +12,7 @@ Not implemented
 ```
 
 ### Kick Power
-  ``` 
+  ``` lua
 KP = 25 + (Kick Power/2)
 ```
 50 to 100 Kick Power's Stat Equals:
