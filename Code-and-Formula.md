@@ -1,4 +1,5 @@
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
+* [Kick Power](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
 * [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
 * [Speed](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#speed)
 * [Passing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#passing)
@@ -6,6 +7,11 @@
 
 # Code and Formula
 ### Finishing
+  ``` 
+Not implemented
+```
+
+### Kick Power
   ``` 
 Not implemented
 ```
