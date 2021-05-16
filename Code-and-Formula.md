@@ -50,8 +50,9 @@ MaxTackleTime = 0.7; MaxSlideTime = 1.5;
 Def = 0.5+( (100-Defense) /200)
 TackleTime = Def*MaxTackleTime; SlideTime =  Def*MaxSlideTime;
 ```
-50 to 100 Kick Power's Stat Equals:
-* Kick Power: 50 ~ 75
+50 to 100 Defense's Stat Equals:
+* TackleTime: 0.525 ~ 0.35
+* SlideTime: 1.125 ~ 0.75
 
 ### Physical
 ``` lua
