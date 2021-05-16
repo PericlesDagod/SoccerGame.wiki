@@ -1,9 +1,9 @@
 * Finishing
 > Not implemented
 * Physical
-> Indicates how much the player weight and how big is his inner circle
+` Indicates how much the player weight and how big is his inner circle `
 * Acceleration
-> Indicates how quickly the player is able to reach his top running speed
+` Indicates how quickly the player is able to reach his top running speed `
 * Speed
 > Indicates player's top running speed
 * Passing
