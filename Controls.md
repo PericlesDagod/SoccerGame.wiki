@@ -7,5 +7,5 @@
 ### Defense
 ![test](https://i.imgur.com/Ym2DwaN.png)
 ### Special Moves
-* (A) , (A) = Pass Feint 
-* (X) , (X) = Shoot Feint ||  (B) , (B) = Shoot Feint
+* (A),(A) = Pass Feint 
+* (X),(X) or (B),(B) = Shoot Feint
