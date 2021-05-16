@@ -50,7 +50,7 @@ Max = 256
 Spd = ( 0.5+(Speed/200) ) * Max
 ```
 50 to 100 Speed's Stat Equals:
-* Acceleration: 192 ~ 256
+* Speed: 192 ~ 256
 
 # Stats Data Base Source
 [Pes Master](https://www.pesmaster.com/pes-2021/)
