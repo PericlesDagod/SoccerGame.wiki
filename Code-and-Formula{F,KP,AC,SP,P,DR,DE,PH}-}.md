@@ -1,24 +1,14 @@
 * [Finishing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#finishing)
-* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
 * [Acceleration](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#acceleration)
 * [Speed](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#speed)
 * [Passing](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#passing)
+* [Physical](https://github.com/PericlesDagod/SoccerGame/wiki/Stats#physical)
 
 # Code and Formula
 ### Finishing
   ``` 
 Not implemented
 ```
-
-### Physical
-``` lua
-Max = 12
-
-PlayerMass = ( (Physical*1.5-50) / 100) * Max
-InnerCircleRadius = PlayerMass
-```
-50 ~ 100 Physical's Stat Equals:
-* Weight and Inner Circle Radius: 3 ~ 12
 
 ### Acceleration
 ``` lua
@@ -43,6 +33,16 @@ Spd = ( 0.5+(Speed/200) ) * Max
   ``` 
 Not implemented
 ```
+
+### Physical
+``` lua
+Max = 12
+
+PlayerMass = ( (Physical*1.5-50) / 100) * Max
+InnerCircleRadius = PlayerMass
+```
+50 ~ 100 Physical's Stat Equals:
+* Weight and Inner Circle Radius: 3 ~ 12
 
 # Stats Data Base Source
 [Pes Master](https://www.pesmaster.com/pes-2021/)
