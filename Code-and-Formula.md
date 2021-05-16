@@ -45,7 +45,10 @@ Not implemented
 
 ### Defense
   ``` lua
-KP = 25 + (Kick Power/2)
+MaxTackleTime = 0.7; MaxSlideTime = 1.5;
+
+Def = 0.5+( (100-Defense) /200)
+TackleTime = Def*MaxTackleTime; SlideTime =  Def*MaxSlideTime;
 ```
 50 to 100 Kick Power's Stat Equals:
 * Kick Power: 50 ~ 75
