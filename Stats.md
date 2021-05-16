@@ -16,6 +16,8 @@
 > Indicates how much the player weight and how big is his inner circle
 * Acceleration
 > Indicates how quickly the player is able to reach his top running speed
+* Speed
+> Indicates player's top running speed
 
 # Code and Formula
 ### Finishing
@@ -43,13 +45,12 @@ Player:ApplyForce( Acc )
 
 ### Speed
 ``` lua
-Max = 1000
+Max = 256
 
-Acc = ( 0.5+(Acceleration/200) ) * Max
-Player:ApplyForce( Acc )
+Spd = ( 0.5+(Speed/200) ) * Max
 ```
-50 to 100 Acceleration's Stat Equals:
-* Acceleration: 750 ~ 1000
+50 to 100 Speed's Stat Equals:
+* Acceleration: 192 ~ 256
 
 # Stats Data Base Source
 [Pes Master](https://www.pesmaster.com/pes-2021/)
