@@ -70,5 +70,5 @@ InnerCircleRadius = PlayerMass
 * Weight and Inner Circle Radius: 3 ~ 12
 
 # Stats Data Base Source
-[Pes DB 2021](https://pesdb.net/pes2021)
-[Pes Master](https://www.pesmaster.com/pes-2021/)
+* [Pes DB 2021](https://pesdb.net/pes2021)
+* [Pes Master](https://www.pesmaster.com/pes-2021/)
