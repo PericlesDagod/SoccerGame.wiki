@@ -14,6 +14,8 @@ Max = GoalSize*0.2
 Finish = (Finishing-40)/60 ) * Max
 Ball.Y = Ball.Y +- Finish ( When Ball.X is = Goal.X ) 
 ```
+if GoalSize=320, 50 to 100 Finishing's Stat Equals:
+* Finishing: 10 ~ 64
 
 ### Kick Power
   ``` lua
