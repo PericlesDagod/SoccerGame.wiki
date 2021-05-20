@@ -8,8 +8,11 @@
 
 # Code and Formula
 ### Finishing
-  ``` 
-Not implemented
+  ``` lua
+Max = GoalSize*0.2
+
+Finish = (Finishing-40)/60 ) * Max
+Ball.Y = Ball.Y +- Finish ( When Ball.X is = Goal.X ) 
 ```
 
 ### Kick Power
