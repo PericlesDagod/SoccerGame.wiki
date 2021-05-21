@@ -51,6 +51,7 @@ Not implemented
 ```
 
 ### Defense
+``` Defense = (Defensive Awareness + Ball Winning + Aggression)/3 ```
   ``` lua
 MaxTackleTime = 0.7; MaxSlideTime = 1.5;
 
