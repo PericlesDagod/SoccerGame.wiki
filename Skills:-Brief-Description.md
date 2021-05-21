@@ -3,4 +3,4 @@
 * Cut Behind & Turn:
 ` Improves shoot and pass feints `
 * Heel Trick:
-` Enables players to pass and shoot using the heel `
+` Improves player passing and shooting backward `
