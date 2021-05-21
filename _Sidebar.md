@@ -9,4 +9,4 @@
 * [Code and Formula](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula)
 
 **Skills**
-* [Brief Description](https://github.com/PericlesDagod/SoccerGame/wiki/Brief-Description)
+* [Brief Description](https://github.com/PericlesDagod/SoccerGame/wiki/Skills:-Brief-Description)
