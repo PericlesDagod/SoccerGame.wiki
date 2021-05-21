@@ -3,7 +3,7 @@
 * [Defense](https://github.com/PericlesDagod/SoccerGame/wiki/Controls#defense)
 * [Special Moves](https://github.com/PericlesDagod/SoccerGame/wiki/Controls#special-moves)
 ### Attack
-![test](https://i.imgur.com/6s2EmxX.png)
+![test](https://i.imgur.com/DcDXCyt.png)
 ### Defense
 ![test](https://i.imgur.com/Ym2DwaN.png)
 ### Special Moves
