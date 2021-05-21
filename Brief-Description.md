@@ -1,5 +1,5 @@
 * Finishing:
-` Indicates the player's shooting accuracy `
+` Indicates the player's shooting accuracy at close range `
 * Kick Power:
 ` Indicates how much power a player can generate when kicking the ball `
 * Acceleration
