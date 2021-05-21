@@ -11,4 +11,3 @@
 ### TODO:
 - [ ] Fix the throw in position bug
 - [ ] Implement other player stats
-- [ ] LB change cursor to player closest to ball
