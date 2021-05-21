@@ -2,6 +2,6 @@
 ## Premier League
 * Chelsea ( 40% )
 ## LaLiga Santander
-* Real Madrid ( 18% )
+* Real Madrid ( 35% )
 ## Bundesliga
-* Bayern Munchen ( 35% )
+* Bayern Munchen ( 15% )
