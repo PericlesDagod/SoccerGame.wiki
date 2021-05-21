@@ -9,7 +9,7 @@
 * [Code and Formula](https://github.com/PericlesDagod/SoccerGame/wiki/Code-and-Formula)
 
 ### Skills Info
-* [Brief Description](https://github.com/PericlesDagod/SoccerGame/wiki/Brief-Description)
+* [Brief Description](https://github.com/PericlesDagod/SoccerGame/wiki/Skills:-Brief-Description)
 
 ### TODO:
 - [ ] Fix the throw in position bug
