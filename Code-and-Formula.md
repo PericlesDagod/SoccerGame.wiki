@@ -9,10 +9,12 @@
 # Code and Formula
 ### Finishing
   ``` lua
-Max = GoalSize*0.2
+if shortRangeShoot() or haveLongRangeShooting() then 
+  Max = GoalSize*0.2
 
-Finish = (Finishing-40)/60 ) * Max
-Ball.Y = Ball.Y +- Finish ( When shoot is going to miss ) 
+  Finish = (Finishing-40)/60 ) * Max
+  Ball.Y = Ball.Y +- Finish ( When shoot is going to miss ) 
+end
 ```
 if GoalSize=320, 50 to 100 Finishing's Stat Equals:
 * Finishing: 10 ~ 64
