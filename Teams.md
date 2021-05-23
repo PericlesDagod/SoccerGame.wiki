@@ -4,4 +4,4 @@
 ## LaLiga Santander
 * Real Madrid ( 35% )
 ## Bundesliga
-* Bayern Munchen ( 15% )
+* Bayern Munchen ( 22% )
