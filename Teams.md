@@ -7,3 +7,5 @@
 ## Bundesliga
 * Bayern Munchen ( 22% )
 * Borussia Dortmund ( 18% )
+## Serie A TIM
+* Juventus ( 15% )
