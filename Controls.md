@@ -10,3 +10,5 @@
 * (A),(A) = Pass Feint 
 * (X),(X) = Shoot Feint
 * (B),(B) = Lob Feint
+### Rising Shots
+* Long Range Shoot with Power > 70%
