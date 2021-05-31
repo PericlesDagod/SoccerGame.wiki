@@ -14,6 +14,7 @@ if shortRangeShoot() or haveLongRangeShooting() then
 
   Finish = (Finishing-40)/60 ) * Max
   Ball.Y = Ball.Y +- Finish ( When shoot is going to miss ) 
+  Ball.Zacc = Power - (Finishing/10)
 end
 ```
 if GoalSize=320, 50 to 100 Finishing's Stat Equals:
