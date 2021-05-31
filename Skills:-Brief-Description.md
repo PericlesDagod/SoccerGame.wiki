@@ -1,4 +1,4 @@
-*Long Range Shotting[LR]:
+* Long Range Shotting[LR]:
 ` Apply Player's Finishing Rating even at long range `
 * [Cut] Cut Behind & Turn:
 ` Improves shoot and pass feints `
