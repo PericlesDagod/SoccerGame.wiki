@@ -4,3 +4,5 @@
 ` Improves shoot and pass feints `
 * Heel Trick:
 ` Improves player passing and shooting backwards `
+* Rising Shots:
+` Enables shots that begin with a low trajectory that rise sharply `
