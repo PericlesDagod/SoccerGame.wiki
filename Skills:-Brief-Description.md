@@ -1,8 +1,8 @@
-* Long Range Shotting[LR]:
+* Long Range Shotting [LR]
 ` Apply Player's Finishing Rating even at long range `
-* [Cut] Cut Behind & Turn:
+* Cut Behind & Turn [Cut]
 ` Improves shoot and pass feints `
-* [Heel] Heel Trick:
+* Heel Trick [Heel]
 ` Improves player passing and shooting backwards `
-* [RS] Rising Shots:
+* Rising Shots [RS]
 ` Enables shots that begin with a low trajectory that rise sharply `
