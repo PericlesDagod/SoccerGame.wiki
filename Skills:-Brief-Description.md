@@ -7,4 +7,4 @@
 * [RS] Rising Shots
 ` Enables shots that begin with a low trajectory that rise sharply `
 * [DS] Dipping Shot
-` Enables shots that begin with a high trajectory that fall sharply. `
+` Enables shots that begin with a high trajectory that fall quickly. `
