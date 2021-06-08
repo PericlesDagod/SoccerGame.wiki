@@ -13,4 +13,4 @@
 ### Rising Shot
 * Shoot holding _**sprint**_ button
 ### Dipping Shot
-* Shoot with _**sprint**_ button unpressed
+* Shoot with _**sprint**_ button released
