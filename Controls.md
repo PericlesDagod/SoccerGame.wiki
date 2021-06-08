@@ -11,6 +11,6 @@
 * (X),(X) = Shoot Feint
 * (B),(B) = Lob Feint
 ### Rising Shot
-* Shoot with dash button pressed
+* Shoot with _**sprint**_ button pressed
 ### Dipping Shot
-* Shoot meanwhile not sprinting
+* Shoot without _**sprint**_ button pressed
