@@ -10,7 +10,7 @@
 * (A),(A) = Pass Feint 
 * (X),(X) = Shoot Feint
 * (B),(B) = Lob Feint
-### Rising Shot
+#### Rising Shot
 * Shoot holding _**sprint**_ button
-### Dipping Shot
+#### Dipping Shot
 * Shoot with _**sprint**_ button released
